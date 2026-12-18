@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-smart-calendar",
-  "homepage": "https://github.com/vbc-official/ai-smart-calendar",
+  "homepage": "https://github.com/vbc-official",
   "description": "Optimize schedules, time-blocking, time-zone coordination, and meeting buffers. Tối ưu lịch trình, phân bổ khung giờ tập trung và điều phối múi giờ họp. Target: Managers, Knowledge Workers / Quản lý, Cá nhân.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [

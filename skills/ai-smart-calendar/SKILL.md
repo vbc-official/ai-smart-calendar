@@ -1,17 +1,7 @@
 ---
 name: ai-smart-calendar
-description: >
-  Optimize schedules, time-blocking, time-zone coordination, and meeting buffers.
-  Tối ưu lịch trình, phân bổ khung giờ tập trung và điều phối múi giờ họp hiệu quả.
-metadata:
-  title: "AI Smart Calendar"
-  group: "Global Bilingual"
-  target_users: "Managers, Knowledge Workers / Quản lý, Cá nhân"
-  menu_categories:
-    - "Automation"
-    - "Business"
-    - "Lifestyle"
-  version: "1.0.0"
+description: >-
+  Use when applying AI Smart Calendar: >
 ---
 
 # AI Smart Calendar
