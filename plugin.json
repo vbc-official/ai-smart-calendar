@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-smart-calendar",
   "homepage": "https://github.com/vbc-official",
-  "description": "Optimize schedules, time-blocking, time-zone coordination, and meeting buffers. Tối ưu lịch trình, phân bổ khung giờ tập trung và điều phối múi giờ họp. Target: Managers, Knowledge Workers / Quản lý, Cá nhân.",
+  "description": "Optimize schedules, time-blocking, time-zone coordination, and meeting buffers | Tối ưu lịch trình, phân bổ khung giờ tập trung và điều phối múi giờ họp",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Lập lịch tuần / Weekly time-blocking: Converting a messy to-do list and fixed meetings into a structured weekly calendar",

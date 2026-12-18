@@ -57,6 +57,14 @@ Copy `skills/ai-smart-calendar/` into `~/.gemini/config/skills/`, `~/.claude/ski
 - *"Điều phối múi giờ / Cross-timezone scheduling: Finding fair meeting overlaps across Vietnam (GMT+7), US (EST/PST), Europe (CET/GMT), and Japan (JST)"*
 - *"Chống quá tải họp / Meeting audit & batching: Consolidating fragmented 30-minute calls to protect 90-120 minute deep-work blocks"*
 
+## English Overview & Agent Prompts
+
+- **Summary:** Optimize schedules, time-blocking, time-zone coordination, and meeting buffers
+- **Target Audience:** Managers, Knowledge Workers
+- **Operating Manual:** See [skills/ai-smart-calendar/SKILL.md](./skills/ai-smart-calendar/SKILL.md) for full English/Vietnamese instructions, smart defaults, and validation checklists.
+- **Sample English Prompts:**
+- *"Use ai-smart-calendar to optimize schedules, time-blocking, time-zone coordination, and meeting buffers."*
+
 ---
 
 ## License / Giấy phép

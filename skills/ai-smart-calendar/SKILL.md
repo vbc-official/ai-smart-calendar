@@ -1,7 +1,7 @@
 ---
 name: ai-smart-calendar
 description: >-
-  Use when applying AI Smart Calendar: >
+  Use when you need to optimize schedules, time-blocking, time-zone coordination, and meeting buffers | Kích hoạt khi cần tối ưu lịch trình, phân bổ khung giờ tập trung và điều phối múi giờ họp.
 ---
 
 # AI Smart Calendar
